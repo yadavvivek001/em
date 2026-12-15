@@ -1,0 +1,676 @@
+PYTHON PROGRAMMING + DATA MINING + PENTAHO
+Simple Notes, Separate Code Examples, and 20 Viva Questions
+
+============================================================
+1. PYTHON BASICS
+============================================================
+
+Python is a high-level, general-purpose programming language.
+It was created by Guido van Rossum. Python is easy to read and uses indentation.
+
+Why use Python?
+- Easy to learn and read.
+- Free and open source.
+- Works on different operating systems.
+- Supports object-oriented programming.
+- Has libraries such as NumPy, Pandas, Matplotlib and SciPy.
+
+============================================================
+2. LISTS
+============================================================
+
+A list stores multiple values. It is ordered, changeable and allows duplicates.
+Lists use square brackets [ ].
+
+CODE 1: Create and print a list
+------------------------------
+list1 = [1, 2, 3, "A", "B"]
+print(list1)
+
+============================================================
+3. FUNCTIONS
+============================================================
+
+A function is a reusable block of code. The def keyword is used to create it.
+Parameters pass values to a function. return sends a result back.
+
+CODE 2: Function to add two numbers
+-----------------------------------
+def add_numbers(a, b):
+    return a + b
+
+print(add_numbers(5, 20))
+
+CODE 3: Function returning multiple values
+-------------------------------------------
+def calculate(a, b):
+    total = a + b
+    difference = a - b
+    return total, difference
+
+sum_value, diff_value = calculate(10, 5)
+print("Sum:", sum_value)
+print("Difference:", diff_value)
+
+CODE 4: Find the largest of three numbers
+------------------------------------------
+def biggest(a, b, c):
+    return max(a, b, c)
+
+print("Largest number:", biggest(10, 25, 15))
+
+============================================================
+4. CONDITIONS AND LOOPS
+============================================================
+
+if / elif / else are used for decisions.
+for loop repeats over a sequence.
+while loop repeats while a condition is true.
+break stops a loop. continue skips the current round.
+
+CODE 5: Check pass or fail
+--------------------------
+marks = 65
+
+if marks >= 40:
+    print("Pass")
+else:
+    print("Fail")
+
+CODE 6: For loop
+----------------
+for i in range(1, 6):
+    print(i)
+
+CODE 7: While loop
+------------------
+i = 1
+while i <= 5:
+    print(i)
+    i += 1
+
+CODE 8: Nested loop - print a simple pattern
+--------------------------------------------
+for i in range(1, 4):
+    for j in range(i):
+        print(i, end=" ")
+    print()
+
+CODE 9: Dictionary
+------------------
+A dictionary stores data in key-value pairs.
+
+details = {"name": "Amit", "course": "Python"}
+print(details.keys())
+print(details.values())
+
+CODE 10: Check leap year
+------------------------
+year = 2024
+
+if year % 400 == 0 or (year % 4 == 0 and year % 100 != 0):
+    print("Leap year")
+else:
+    print("Not a leap year")
+
+CODE 11: Exception handling
+---------------------------
+try:
+    number = int(input("Enter a number: "))
+    print(10 / number)
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+except ValueError:
+    print("Enter a valid number")
+
+CODE 12: Print prime numbers up to a limit
+------------------------------------------
+limit = 20
+
+for number in range(2, limit + 1):
+    is_prime = True
+    for i in range(2, number):
+        if number % i == 0:
+            is_prime = False
+            break
+    if is_prime:
+        print(number, end=" ")
+print()
+
+============================================================
+5. NUMPY
+============================================================
+
+NumPy is a Python library for working with numerical arrays.
+An array index starts at 0.
+
+Useful commands:
+- np.array() creates an array.
+- ndim gives the number of dimensions.
+- shape gives the array dimensions.
+- size gives the number of elements.
+- np.sort() sorts an array.
+- np.concatenate() joins arrays.
+- reshape() changes the array shape without changing its data.
+- mean(), median() and std() calculate statistics.
+
+Install: pip install numpy
+
+CODE 13: Create and access an array
+-----------------------------------
+import numpy as np
+
+data = np.array([10, 20, 30, 40, 50])
+print(data)
+print("First value:", data[0])
+print("First three:", data[:3])
+print("From index 2:", data[2:])
+print("Dimensions:", data.ndim)
+print("Shape:", data.shape)
+print("Size:", data.size)
+
+CODE 14: Array operations
+-------------------------
+import numpy as np
+
+a = np.array([10, 20, 30])
+b = np.array([2, 4, 5])
+
+print("Addition:", a + b)
+print("Subtraction:", a - b)
+print("Multiplication:", a * b)
+print("Division:", a / b)
+
+CODE 15: Sort, join and reshape arrays
+--------------------------------------
+import numpy as np
+
+arr = np.array([4, 1, 3, 2])
+print("Sorted:", np.sort(arr))
+
+joined = np.concatenate(([1, 2, 3], [4, 5, 6]))
+print("Joined:", joined)
+
+values = np.arange(6)
+print(values.reshape(3, 2))
+
+CODE 16: Array statistics and random values
+-------------------------------------------
+import numpy as np
+
+data = np.array([10, 20, 30, 40, 50])
+print("Mean:", np.mean(data))
+print("Median:", np.median(data))
+print("Standard deviation:", np.std(data))
+print("Random values:", np.random.rand(5))
+
+============================================================
+6. PANDAS
+============================================================
+
+Pandas is used to read, organize and analyse data.
+A DataFrame is a table with rows and columns.
+A CSV file stores tabular data as text separated by commas.
+
+Install: pip install pandas
+
+CODE 17: Create a DataFrame
+---------------------------
+import pandas as pd
+
+data = {
+    "Name": ["Amit", "Priya", "Rahul"],
+    "Marks": [85, 35, 91]
+}
+
+df = pd.DataFrame(data)
+print(df)
+
+CODE 18: Read a CSV file
+------------------------
+import pandas as pd
+
+df = pd.read_csv("students.csv")
+print(df)
+print("Columns:", df.columns.tolist())
+print("Rows:", df.shape[0])
+print("Columns count:", df.shape[1])
+
+CODE 19: Apply a function to marks
+----------------------------------
+import pandas as pd
+
+df = pd.DataFrame({
+    "Name": ["Amit", "Priya", "Rahul"],
+    "Marks": [85, 35, 91]
+})
+
+df["Result"] = df["Marks"].apply(
+    lambda marks: "Pass" if marks >= 40 else "Fail"
+)
+print(df)
+
+CODE 20: Select, filter and sort data
+-------------------------------------
+import pandas as pd
+
+df = pd.DataFrame({
+    "Name": ["Amit", "Priya", "Rahul"],
+    "Age": [24, 30, 22],
+    "City": ["Mumbai", "Pune", "Mumbai"]
+})
+
+print(df["Name"])
+print(df.iloc[:2])
+print(df[df["Age"] > 25])
+print(df.sort_values(by="Age"))
+
+CODE 21: Handle missing values
+------------------------------
+import pandas as pd
+import numpy as np
+
+df = pd.DataFrame({
+    "Name": ["Amit", "Priya", None],
+    "Age": [24, np.nan, 22]
+})
+
+print(df.fillna({"Name": "Unknown", "Age": df["Age"].mean()}))
+print(df.dropna())
+
+CODE 22: Add, remove and rename columns
+---------------------------------------
+import pandas as pd
+
+df = pd.DataFrame({"Name": ["Amit", "Priya"], "Age": [24, 30]})
+df["Next Year Age"] = df["Age"] + 1
+print(df)
+
+print(df.drop(columns=["Age"]))
+print(df.rename(columns={"Name": "Student Name"}))
+
+CODE 23: Combine two DataFrames using merge
+-------------------------------------------
+import pandas as pd
+
+students = pd.DataFrame({
+    "ID": [1, 2],
+    "Name": ["Amit", "Priya"]
+})
+fees = pd.DataFrame({
+    "ID": [1, 2],
+    "Fees": [5000, 6000]
+})
+
+result = pd.merge(students, fees, on="ID")
+print(result)
+
+CODE 24: Remove duplicate records
+---------------------------------
+import pandas as pd
+
+df = pd.DataFrame({
+    "Name": ["Amit", "Priya", "Amit"],
+    "Roll_No": [1, 2, 1]
+})
+
+print(df.drop_duplicates(subset="Roll_No"))
+
+CODE 25: Join DataFrames using concat
+-------------------------------------
+import pandas as pd
+
+df1 = pd.DataFrame({"Name": ["Amit", "Priya"]})
+df2 = pd.DataFrame({"Name": ["Rahul", "Sneha"]})
+
+result = pd.concat([df1, df2], ignore_index=True)
+print(result)
+
+Data Wrangling:
+Data wrangling means cleaning and changing raw data so it can be analysed.
+Common tasks are handling missing values, filtering, sorting and reshaping data.
+
+============================================================
+7. DATA VISUALIZATION - MATPLOTLIB AND SEABORN
+============================================================
+
+Matplotlib is used to create charts and graphs.
+Seaborn is used to create statistical charts.
+
+Install: pip install matplotlib seaborn
+
+CODE 26: Line chart
+-------------------
+import matplotlib.pyplot as plt
+
+x = [1, 2, 3, 4]
+y = [10, 20, 15, 25]
+
+plt.plot(x, y, marker="o")
+plt.xlabel("X-axis")
+plt.ylabel("Y-axis")
+plt.title("Line Chart")
+plt.show()
+
+CODE 27: Bar chart
+------------------
+import matplotlib.pyplot as plt
+
+subjects = ["Python", "Java", "PHP"]
+marks = [85, 70, 75]
+
+plt.bar(subjects, marks)
+plt.xlabel("Subjects")
+plt.ylabel("Marks")
+plt.title("Subject Marks")
+plt.show()
+
+CODE 28: Histogram
+------------------
+import matplotlib.pyplot as plt
+
+marks = [35, 42, 48, 52, 55, 60, 65, 70, 80, 90]
+
+plt.hist(marks, bins=5, edgecolor="black")
+plt.xlabel("Marks")
+plt.ylabel("Frequency")
+plt.title("Marks Distribution")
+plt.show()
+
+CODE 29: Scatter plot
+--------------------
+import matplotlib.pyplot as plt
+
+x = [1, 2, 3, 4]
+y = [8, 6, 4, 2]
+
+plt.scatter(x, y)
+plt.xlabel("X")
+plt.ylabel("Y")
+plt.title("Scatter Plot")
+plt.show()
+
+CODE 30: Box plot
+-----------------
+import matplotlib.pyplot as plt
+
+data = [
+    [45, 50, 55, 60, 65],
+    [40, 45, 50, 55, 60],
+    [50, 55, 60, 65, 70]
+]
+
+plt.boxplot(data, labels=["Python", "Java", "Data Science"])
+plt.title("Marks Distribution")
+plt.ylabel("Marks")
+plt.show()
+
+CODE 31: Heatmap
+----------------
+import matplotlib.pyplot as plt
+import numpy as np
+
+data = np.array([
+    [80, 70, 85],
+    [65, 75, 70],
+    [90, 85, 95]
+])
+
+plt.imshow(data, cmap="hot")
+plt.colorbar()
+plt.title("Marks Heatmap")
+plt.xlabel("Subjects")
+plt.ylabel("Students")
+plt.show()
+
+CODE 32: Seaborn histogram
+--------------------------
+import seaborn as sns
+import matplotlib.pyplot as plt
+
+bills = [120, 150, 180, 200, 220, 250, 300, 350, 400]
+sns.histplot(bills, kde=True)
+plt.title("Bill Distribution")
+plt.show()
+
+============================================================
+8. SCIPY
+============================================================
+
+SciPy means Scientific Python. It is used for scientific and mathematical work.
+It provides scientific constants and tools for statistics and optimization.
+
+Install: pip install scipy
+
+CODE 33: Use SciPy constants
+----------------------------
+from scipy import constants
+
+print("Pi:", constants.pi)
+print("Speed of light:", constants.c)
+print("Gravitational constant:", constants.G)
+
+============================================================
+9. DATA MINING AND MACHINE LEARNING
+============================================================
+
+Data mining means finding useful patterns and information from data.
+Machine learning allows a computer to learn patterns from data and make predictions.
+
+Common methods:
+- Classification: predicts a category.
+- Regression: predicts a numerical value.
+- Clustering: groups similar data.
+- Association rules: finds items that occur together.
+
+Linear Regression:
+A regression method used to predict a numerical value.
+
+CODE 34: Simple Linear Regression
+---------------------------------
+import numpy as np
+from sklearn.linear_model import LinearRegression
+
+X = np.array([[1], [2], [3], [4], [5]])
+y = np.array([10, 20, 30, 40, 50])
+
+model = LinearRegression()
+model.fit(X, y)
+print("Prediction for 6:", model.predict([[6]]))
+print("Coefficient:", model.coef_)
+print("Intercept:", model.intercept_)
+
+KNN (K-Nearest Neighbors):
+KNN predicts a class by looking at the nearest data points.
+
+CODE 35: KNN classification using Iris data
+-------------------------------------------
+from sklearn.datasets import load_iris
+from sklearn.model_selection import train_test_split
+from sklearn.neighbors import KNeighborsClassifier
+from sklearn.metrics import accuracy_score
+
+iris = load_iris()
+X = iris.data
+y = iris.target
+
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.3, random_state=42
+)
+
+model = KNeighborsClassifier(n_neighbors=3)
+model.fit(X_train, y_train)
+predictions = model.predict(X_test)
+print("Accuracy:", accuracy_score(y_test, predictions))
+
+K-Means Clustering:
+K-Means groups data into K clusters.
+The Elbow Method helps choose K by looking for the point where the WCSS curve starts to flatten.
+WCSS means Within-Cluster Sum of Squares. Lower WCSS means points are closer to their cluster centres.
+
+CODE 36: Elbow method
+---------------------
+import matplotlib.pyplot as plt
+from sklearn.cluster import KMeans
+from sklearn.datasets import load_iris
+
+X = load_iris().data
+wcss = []
+
+for k in range(1, 6):
+    model = KMeans(n_clusters=k, random_state=42, n_init=10)
+    model.fit(X)
+    wcss.append(model.inertia_)
+
+plt.plot(range(1, 6), wcss, marker="o")
+plt.xlabel("Number of clusters (K)")
+plt.ylabel("WCSS")
+plt.title("Elbow Method")
+plt.show()
+
+Model Evaluation:
+- MAE (Mean Absolute Error): average absolute difference between actual and predicted values. Lower is better.
+- R-squared (R2): shows how well a regression model explains variation in the data. 1 is perfect; 0 is like predicting the mean; below 0 is worse than predicting the mean.
+- Confusion Matrix: compares actual classes with predicted classes.
+- Accuracy: correct predictions divided by total predictions.
+
+CODE 37: MAE and R-squared
+--------------------------
+from sklearn.metrics import mean_absolute_error, r2_score
+
+actual = [3, 5, 7, 9]
+predicted = [2, 5, 8, 8]
+
+print("MAE:", mean_absolute_error(actual, predicted))
+print("R-squared:", r2_score(actual, predicted))
+
+CODE 38: Confusion Matrix
+-------------------------
+from sklearn.metrics import confusion_matrix
+
+actual = [0, 1, 2, 1, 0, 2]
+predicted = [0, 1, 1, 1, 0, 2]
+
+print(confusion_matrix(actual, predicted))
+
+Apriori Algorithm:
+Apriori finds association rules between items.
+Support measures how often an itemset occurs.
+Confidence measures how often Y appears when X appears.
+Lift compares the rule's confidence with the normal occurrence of Y.
+- Lift greater than 1: positive association.
+- Lift equal to 1: no association.
+- Lift less than 1: negative association.
+
+Install: pip install mlxtend pandas
+
+CODE 39: Simple Apriori example
+-------------------------------
+import pandas as pd
+from mlxtend.preprocessing import TransactionEncoder
+from mlxtend.frequent_patterns import apriori, association_rules
+
+transactions = [
+    ["Bread", "Milk"],
+    ["Bread", "Diaper", "Beer"],
+    ["Milk", "Diaper", "Beer"],
+    ["Bread", "Milk", "Diaper"]
+]
+
+encoder = TransactionEncoder()
+encoded = encoder.fit(transactions).transform(transactions)
+df = pd.DataFrame(encoded, columns=encoder.columns_)
+
+frequent_items = apriori(df, min_support=0.25, use_colnames=True)
+rules = association_rules(
+    frequent_items, metric="confidence", min_threshold=0.5
+)
+print(rules)
+
+Decision Tree - Gini Index:
+A decision tree uses the Gini Index to measure how mixed the classes are in a node.
+Gini = 1 - sum of (class probability squared).
+Gini = 0 means the node contains only one class.
+
+============================================================
+10. PENTAHO FOR DATA MINING
+============================================================
+
+Pentaho Data Integration (PDI) is a tool used to collect, clean, transform and load data.
+This process is called ETL:
+- Extract: read data from a source.
+- Transform: clean or change the data.
+- Load: save the result to a destination.
+
+Important Pentaho terms:
+- Spoon: the graphical interface used to create and run data workflows.
+- Transformation: a group of steps used to process data.
+- Job: controls and runs tasks or transformations in a sequence.
+- Step: one operation, such as reading a CSV file or filtering rows.
+
+Simple example workflow:
+CSV Input -> Select Values -> Filter Rows -> Table Output
+
+============================================================
+11. VIVA QUESTIONS AND ANSWERS (20)
+============================================================
+
+1. What is Python?
+   Python is a high-level, general-purpose programming language.
+
+2. Who created Python?
+   Guido van Rossum.
+
+3. What is a list?
+   A list is an ordered and changeable collection of values.
+
+4. What is a function?
+   A reusable block of code created using def.
+
+5. What is a loop?
+   A loop repeats a block of code.
+
+6. What is a dictionary?
+   A collection that stores key-value pairs.
+
+7. What is exception handling?
+   It handles errors using try and except.
+
+8. What is NumPy?
+   A Python library used for numerical arrays and calculations.
+
+9. What is Pandas?
+   A Python library used to work with and analyse data.
+
+10. What is a DataFrame?
+    A two-dimensional table with rows and columns.
+
+11. What is a CSV file?
+    A text file that stores data separated by commas.
+
+12. What is data wrangling?
+    Cleaning and changing raw data before analysis.
+
+13. What is Matplotlib?
+    A Python library used to create graphs and charts.
+
+14. What is SciPy?
+    A Python library used for scientific and mathematical calculations.
+
+15. What is data mining?
+    Finding useful patterns and information from data.
+
+16. What is classification?
+    Predicting a category or class from data.
+
+17. What is clustering?
+    Grouping similar data points together.
+
+18. What is the Apriori algorithm?
+    An algorithm used to find associations between items.
+
+19. What is Pentaho?
+    A tool used for data integration and ETL tasks.
+
+20. What is the difference between a job and a transformation in Pentaho?
+    A transformation processes data; a job controls and runs tasks in sequence.
