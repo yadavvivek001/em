@@ -1,38 +1,608 @@
-public class StringDemo {
-    public static void main(String[] args) {
+JAVA PRACTICAL + VIVA EXAM NOTES Modules 1 to 6 | Programs, Outputs,
+Viva Questions and Hinglish Explanations
 
-        String s1 = null;
-        String s2 = "";
-        String s3 = "Java Programming";
+============================================================ MODULE 1:
+STRING MANIPULATIONS
+============================================================
 
-        // Null checking
+1.1 IMPORTANT PROGRAM: NULL, EMPTY, COMPARISON, SPLIT AND CONVERSION
+
+CODE: public class StringDemo { public static void main(String[] args) {
+String s1 = null; String s2 = ““; String s3 =”Java Programming”;
+
         if (s1 == null) {
             System.out.println("String is null");
         }
 
-        // Empty checking
         if (s2.isEmpty()) {
             System.out.println("String is empty");
         }
 
-        // String comparison
         String a = "Java";
         String b = "Java";
-
         System.out.println(a.equals(b));
 
-        // Split string
         String str = "Java,Python,Spring";
         String[] arr = str.split(",");
-
         for (String x : arr) {
             System.out.println(x);
         }
 
-        // Convert integer to String
         int num = 100;
         String value = String.valueOf(num);
-
         System.out.println(value);
     }
+
 }
+
+OUTPUT: String is null String is empty true Java Python Spring 100
+
+HINGLISH EXPLANATION: - null: String reference kisi object ko point nahi
+karta. - isEmpty(): Check karta hai String empty hai ya nahi. -
+equals(): Do strings ka content compare karta hai. - split(): String ko
+parts mein divide karta hai. - String.valueOf(): Dusre data type ko
+String mein convert karta hai.
+
+1.2 PROGRAM: STRING, STRINGBUILDER AND STRINGBUFFER
+
+CODE: public class StringClasses { public static void main(String[]
+args) { String s = “Hello”; s = s + ” Java”; System.out.println(s);
+
+        StringBuilder sb = new StringBuilder("Hello");
+        sb.append(" Java");
+        System.out.println(sb);
+
+        StringBuffer sf = new StringBuffer("Hello");
+        sf.append(" World");
+        System.out.println(sf);
+    }
+
+}
+
+OUTPUT: Hello Java Hello Java Hello World
+
+HINGLISH: String immutable hoti hai. StringBuilder aur StringBuffer
+mutable hote hain. StringBuffer synchronized/thread-safe hota hai;
+StringBuilder synchronized nahi hota.
+
+1.3 PROGRAM: PATTERN, MATCHER, STRINGTOKENIZER, CHARACTER AND
+STRINGJOINER
+
+CODE: import java.util.regex.; import java.util.;
+
+public class UtilityDemo { public static void main(String[] args) {
+Pattern p = Pattern.compile(“[0-9]+”); Matcher m = p.matcher(“Java123”);
+while (m.find()) { System.out.println(m.group()); }
+
+        StringTokenizer st =
+            new StringTokenizer("Java Python C++");
+        while (st.hasMoreTokens()) {
+            System.out.println(st.nextToken());
+        }
+
+        char ch = 'A';
+        System.out.println(Character.isLetter(ch));
+
+        StringJoiner sj = new StringJoiner(", ");
+        sj.add("Java");
+        sj.add("Python");
+        sj.add("C++");
+        System.out.println(sj);
+    }
+
+}
+
+OUTPUT: 123 Java Python C++ true Java, Python, C++
+
+OTHER MODULE 1 CLASSES: - CharSequence: Character sequences represent
+karne wala interface. - CharArrayReader: Character array se read karta
+hai. - CharArrayWriter: Character array mein write karta hai. -
+StringReader: String se characters read karta hai. - StringWriter:
+Characters ko String form mein write/store karta hai. - Formatter:
+Formatted output banata hai. - StringTokenizer: Text ko tokens mein
+divide karta hai. - StringJoiner: Delimiter ke saath strings join karta
+hai.
+
+MODULE 1 VIVA QUESTIONS AND ANSWERS
+
+Q1. What is String in Java? Answer: String is a sequence of characters
+used to store text. Hinglish: String ka use text store karne ke liye
+hota hai, jaise name ya address.
+
+Q2. Why is String immutable? Answer: A String object cannot be changed
+after it is created. Hinglish: Ek baar String banne ke baad uska
+original content change nahi hota. Modification par nayi String ban
+sakti hai.
+
+Q3. Difference between == and equals()? Answer: == compares references;
+equals() compares content. Hinglish: == check karta hai references same
+object ko point karte hain ya nahi. equals() andar ka data compare karta
+hai.
+
+Q4. What is Unicode? Answer: Unicode is a standard used to represent
+characters of different languages. Hinglish: Different languages ke
+characters ko represent karne ka common standard hai.
+
+Q5. What is character encoding? Answer: Character encoding represents
+characters as bytes for storage and transmission. Hinglish: Computer
+mein characters ko bytes ke form mein represent karne ka method.
+Example: UTF-8.
+
+Q6. What is StringBuilder? Answer: StringBuilder is a mutable class used
+to modify character sequences. Hinglish: String ko baar-baar change
+karna ho toh StringBuilder useful hai.
+
+Q7. Difference between StringBuilder and StringBuffer? Answer:
+StringBuffer is synchronized and thread-safe; StringBuilder is not
+synchronized. Hinglish: Multiple threads ke use case mein StringBuffer
+thread-safe hota hai.
+
+Q8. What are Pattern and Matcher? Answer: Pattern represents a regular
+expression; Matcher checks text against that pattern. Hinglish: Pattern
+rule banata hai aur Matcher check karta hai ki text rule follow karta
+hai ya nahi.
+
+Q9. What is StringTokenizer? Answer: It divides a String into smaller
+tokens. Hinglish: Sentence ko words ya parts mein todta hai.
+
+Q10. What is StringJoiner? Answer: It joins multiple strings using a
+delimiter. Hinglish: Strings ko comma, dash jaise separator se join
+karta hai.
+
+============================================================ MODULE 2:
+JAVA COLLECTIONS
+============================================================
+
+2.1 PROGRAM: ARRAYLIST, ITERATOR AND LISTITERATOR
+
+CODE: import java.util.*;
+
+public class ListDemo { public static void main(String[] args) {
+ArrayList list = new ArrayList<>(); list.add(“Java”);
+list.add(“Python”); list.add(“Spring”);
+
+        System.out.println(list);
+
+        Iterator<String> it = list.iterator();
+        while (it.hasNext()) {
+            System.out.println(it.next());
+        }
+
+        ListIterator<String> li = list.listIterator();
+        while (li.hasNext()) {
+            System.out.println(li.next());
+        }
+
+        while (li.hasPrevious()) {
+            System.out.println(li.previous());
+        }
+    }
+
+}
+
+HINGLISH: ArrayList multiple values store karta hai. add() element add
+karta hai. Iterator collection ko forward traverse karta hai. hasNext()
+check karta hai next element hai ya nahi. next() next element deta hai.
+ListIterator forward aur backward dono direction mein traverse kar sakta
+hai.
+
+2.2 PROGRAM: SET, TREESET, HASHMAP, QUEUE AND LINKEDLIST
+
+CODE: import java.util.*;
+
+public class CollectionDemo { public static void main(String[] args) {
+Set set = new HashSet<>(); set.add(10); set.add(20); set.add(10);
+System.out.println(set);
+
+        TreeSet<Integer> ts = new TreeSet<>();
+        ts.add(30);
+        ts.add(10);
+        ts.add(20);
+        System.out.println(ts);
+
+        HashMap<Integer, String> map = new HashMap<>();
+        map.put(1, "Rahul");
+        map.put(2, "Amit");
+        System.out.println(map.get(1));
+
+        Queue<String> q = new LinkedList<>();
+        q.add("A");
+        q.add("B");
+        q.add("C");
+        System.out.println(q.poll());
+
+        LinkedList<String> ll = new LinkedList<>();
+        ll.add("Java");
+        ll.add("Python");
+        ll.addFirst("C++");
+        System.out.println(ll);
+    }
+
+}
+
+POSSIBLE OUTPUT: [10, 20] (HashSet order is not guaranteed) [10, 20, 30]
+Rahul A [C++, Java, Python]
+
+2.3 PROGRAM: LAMBDA EXPRESSION
+
+CODE: import java.util.*;
+
+public class LambdaDemo { public static void main(String[] args) {
+ArrayList names = new ArrayList<>(); names.add(“Rahul”);
+names.add(“Amit”); names.add(“Priya”);
+
+        names.forEach(name -> System.out.println(name));
+    }
+
+}
+
+HINGLISH: Lambda expression short syntax mein functional interface ka
+implementation likhne deta hai. Syntax: (parameters) -> expression
+
+IMPORTANT COLLECTION DIFFERENCES: - List: Duplicates allowed; positional
+order maintained. - ArrayList: Resizable array implementation of List. -
+Set: Duplicate elements not allowed. - HashSet: No guaranteed iteration
+order. - TreeSet: Unique elements sorted order mein. - Map: Key-value
+pairs store karta hai. - HashMap: Unique keys; order guaranteed nahi. -
+Queue: Generally FIFO processing. - LinkedList: Doubly linked list
+implementation. - Iterator: Forward traversal. - ListIterator: Forward
+and backward traversal.
+
+MODULE 2 VIVA QUESTIONS AND ANSWERS
+
+Q1. What is Collection Framework? Answer: It is a set of classes and
+interfaces used to store and manipulate groups of objects. Hinglish:
+Multiple objects ko store aur manage karne ka ready-made framework hai.
+
+Q2. Difference between List and Set? Answer: List allows duplicates; Set
+does not allow duplicates. Hinglish: List mein same value multiple times
+aa sakti hai, Set mein nahi.
+
+Q3. What is ArrayList? Answer: ArrayList is a resizable array
+implementation of the List interface. Hinglish: Array ka size fixed hota
+hai, ArrayList ka size zaroorat ke hisaab se badh sakta hai.
+
+Q4. What is HashMap? Answer: HashMap stores data in key-value pairs.
+Hinglish: Ek key ke against value store hoti hai.
+
+Q5. Can HashMap contain duplicate keys? Answer: No. A new value replaces
+the previous value for an existing key. Hinglish: Same key dobara daalne
+par purani value replace ho jaati hai.
+
+Q6. What is TreeSet? Answer: TreeSet stores unique elements in sorted
+order. Hinglish: Duplicate allow nahi karta aur elements sorted rakhta
+hai.
+
+Q7. What is Queue? Answer: Queue is a collection that generally follows
+FIFO (First In First Out). Hinglish: Jo pehle aayega woh pehle bahar
+jayega.
+
+Q8. Difference between Iterator and ListIterator? Answer: Iterator
+supports forward traversal; ListIterator supports forward and backward
+traversal. Hinglish: Iterator sirf aage, ListIterator aage aur peeche
+dono taraf ja sakta hai.
+
+Q9. What is LinkedList? Answer: LinkedList is a doubly linked list
+implementation of List and Deque. Hinglish: Elements linked nodes ke
+form mein store hote hain.
+
+Q10. What is Lambda Expression? Answer: It is a short way to implement a
+functional interface. Hinglish: Kam code mein function-like behavior
+likhne ka tareeka.
+
+Q11. Difference between Collection and Collections? Answer: Collection
+is an interface; Collections is a utility class. Hinglish: Collection
+data structure interface hai; Collections sorting/searching jaise helper
+methods deta hai.
+
+Q12. What is FIFO? Answer: First In First Out. Hinglish: Jo element
+sabse pehle insert hua, woh pehle remove hoga.
+
+============================================================ MODULE 3:
+SPRING FRAMEWORK
+============================================================
+
+3.1 CONSTRUCTOR INJECTION USING XML
+
+Student.java: public class Student { private String name;
+
+    public Student(String name) {
+        this.name = name;
+    }
+
+    public void display() {
+        System.out.println("Name: " + name);
+    }
+
+}
+
+MainApp.java: import org.springframework.context.; import
+org.springframework.context.support.;
+
+public class MainApp { public static void main(String[] args) {
+ApplicationContext context = new
+ClassPathXmlApplicationContext(“beans.xml”);
+
+        Student s = context.getBean("student", Student.class);
+        s.display();
+    }
+
+}
+
+beans.xml:
+
+    <bean id="student" class="Student">
+        <constructor-arg value="Rahul"/>
+    </bean>
+
+OUTPUT: Name: Rahul
+
+HINGLISH: Student class hai. Constructor value receive karta hai.
+beans.xml Spring ko batata hai kaunsa bean banana hai. constructor-arg
+constructor ko value deta hai. ApplicationContext Spring container hai.
+getBean() container se object leta hai.
+
+3.2 ANNOTATION-BASED CONFIGURATION
+
+Student.java: package com.example;
+
+import org.springframework.stereotype.Component;
+
+@Component public class Student { private String name = “Rahul”;
+
+    public void display() {
+        System.out.println(name);
+    }
+
+}
+
+AppConfig.java: package com.example;
+
+import org.springframework.context.annotation.*;
+
+@Configuration @ComponentScan(basePackages = “com.example”) public class
+AppConfig { }
+
+MainApp.java: package com.example;
+
+import org.springframework.context.annotation.*;
+
+public class MainApp { public static void main(String[] args) {
+AnnotationConfigApplicationContext context = new
+AnnotationConfigApplicationContext(AppConfig.class);
+
+        Student s = context.getBean(Student.class);
+        s.display();
+        context.close();
+    }
+
+}
+
+OUTPUT: Rahul
+
+3.3 SETTER INJECTION
+
+Student.java: public class Student { private String name;
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public void display() {
+        System.out.println(name);
+    }
+
+}
+
+XML:
+
+HINGLISH: Constructor Injection mein object banate waqt dependency di
+jaati hai. Setter Injection mein object banne ke baad setter method se
+dependency di jaati hai.
+
+IMPORTANT SPRING ANNOTATIONS: @Component: Class ko Spring bean banata
+hai. @Configuration: Configuration class batata hai. @ComponentScan:
+Components scan karta hai. @Autowired: Dependency inject karta hai.
+@Bean: Method se bean create karta hai. @Service: Service layer identify
+karta hai. @Repository: Data access layer identify karta hai.
+
+MODULE 3 VIVA QUESTIONS AND ANSWERS
+
+Q1. What is Spring Framework? Answer: Spring is a Java framework used to
+develop enterprise applications. Hinglish: Java applications develop
+karne ke liye framework hai.
+
+Q2. What is IoC? Answer: Inversion of Control means Spring controls
+object creation and management. Hinglish: Objects create aur manage
+karne ka control Spring container ke paas hota hai.
+
+Q3. What is Dependency Injection? Answer: It is a technique in which an
+object receives its dependencies from an external source. Hinglish: Ek
+class ko doosri class ki zaroorat ho toh Spring required object provide
+karta hai.
+
+Q4. What is a Bean? Answer: A bean is an object managed by the Spring
+IoC container. Hinglish: Spring container jis object ko create aur
+manage karta hai use Bean bolte hain.
+
+Q5. What is ApplicationContext? Answer: It is a Spring container used to
+manage beans and application configuration. Hinglish: Ye Spring ka
+container hai jo beans manage karta hai.
+
+Q6. What is Constructor Injection? Answer: Dependencies are provided
+through a class constructor. Hinglish: Constructor ke through dependency
+dena.
+
+Q7. What is Setter Injection? Answer: Dependencies are provided through
+setter methods. Hinglish: Setter method ke through dependency dena.
+
+Q8. Difference between XML and Annotation Configuration? Answer: XML
+configuration uses an external XML file; annotation configuration uses
+annotations in Java classes. Hinglish: XML mein alag file, annotation
+mein Java class ke andar configuration hoti hai.
+
+Q9. What is Autowiring? Answer: Autowiring automatically injects
+dependencies into Spring beans. Hinglish: Spring required dependency
+automatically inject karta hai.
+
+Q10. Which injection is preferred? Answer: Constructor injection is
+generally preferred for mandatory dependencies; setter injection is
+useful for optional dependencies. Hinglish: Mandatory dependency ke liye
+constructor injection generally better hai.
+
+============================================================ MODULE 4:
+SPRING JDBC WITH MYSQL
+============================================================
+
+DATABASE SETUP:
+
+CREATE DATABASE college; USE college;
+
+CREATE TABLE student ( id INT PRIMARY KEY, name VARCHAR(50), marks INT
+);
+
+4.1 SPRING JDBC: INSERT USING JDBCTEMPLATE
+
+StudentDAO.java: import org.springframework.jdbc.core.JdbcTemplate;
+
+public class StudentDAO { private JdbcTemplate jdbcTemplate;
+
+    public void setJdbcTemplate(JdbcTemplate jdbcTemplate) {
+        this.jdbcTemplate = jdbcTemplate;
+    }
+
+    public void insertStudent() {
+        String sql = "INSERT INTO student VALUES(1, 'Rahul', 85)";
+        jdbcTemplate.update(sql);
+        System.out.println("Record Inserted");
+    }
+
+}
+
+SPRING XML CONFIGURATION:
+
+Required dependencies: Spring JDBC, Spring Context, MySQL Connector/J.
+Database username and password apne system ke according set karein.
+
+4.2 PREPAREDSTATEMENTCALLBACK
+
+CODE: import org.springframework.jdbc.core.; import java.sql.;
+
+public class StudentDAO { private JdbcTemplate jdbcTemplate;
+
+    public void setJdbcTemplate(JdbcTemplate jdbcTemplate) {
+        this.jdbcTemplate = jdbcTemplate;
+    }
+
+    public void insert() {
+        String sql = "INSERT INTO student VALUES(?, ?, ?)";
+
+        jdbcTemplate.execute(sql,
+            new PreparedStatementCallback<Boolean>() {
+                public Boolean doInPreparedStatement(
+                    PreparedStatement ps) throws SQLException {
+
+                    ps.setInt(1, 2);
+                    ps.setString(2, "Amit");
+                    ps.setInt(3, 90);
+                    return ps.executeUpdate() > 0;
+                }
+            });
+
+        System.out.println("Record Inserted");
+    }
+
+}
+
+HINGLISH: PreparedStatement parameterized SQL query execute karta hai. ?
+placeholder hota hai. setInt() integer value set karta hai. setString()
+String value set karta hai. executeUpdate() insert/update/delete execute
+karta hai. PreparedStatementCallback custom PreparedStatement operation
+karne deta hai.
+
+4.3 ROWMAPPER
+
+Student.java: public class Student { private int id; private String
+name; private int marks;
+
+    public void setId(int id) { this.id = id; }
+    public void setName(String name) { this.name = name; }
+    public void setMarks(int marks) { this.marks = marks; }
+
+    public String getName() { return name; }
+
+}
+
+StudentDAO.java: import org.springframework.jdbc.core.; import
+java.sql.; import java.util.*;
+
+public class StudentDAO { private JdbcTemplate jdbcTemplate;
+
+    public void setJdbcTemplate(JdbcTemplate jdbcTemplate) {
+        this.jdbcTemplate = jdbcTemplate;
+    }
+
+    public void displayStudents() {
+        String sql = "SELECT * FROM student";
+
+        List<Student> list = jdbcTemplate.query(
+            sql,
+            new RowMapper<Student>() {
+                public Student mapRow(ResultSet rs, int rowNum)
+                    throws SQLException {
+
+                    Student s = new Student();
+                    s.setId(rs.getInt("id"));
+                    s.setName(rs.getString("name"));
+                    s.setMarks(rs.getInt("marks"));
+                    return s;
+                }
+            }
+        );
+
+        for (Student s : list) {
+            System.out.println(s.getName());
+        }
+    }
+
+}
+
+HINGLISH: RowMapper ResultSet ki har row ka data lekar Java object mein
+convert karta hai.
+
+IMPORTANT JDBCTEMPLATE METHODS: update(): Insert, Update, Delete.
+query(): Multiple records retrieve. queryForObject(): Single
+value/object retrieve. execute(): SQL statement execute.
+
+MODULE 4 VIVA QUESTIONS AND ANSWERS
+
+Q1. What is JDBC? Answer: JDBC stands for Java Database Connectivity. It
+connects Java applications with databases. Hinglish: Java program ko
+database se connect karta hai.
+
+Q2. What is Spring JDBC? Answer: Spring JDBC simplifies database
+operations and reduces boilerplate JDBC code. Hinglish: Database code ko
+easy banata hai.
+
+Q3. What is JdbcTemplate? Answer: A Spring class used to execute SQL
+queries and perform database operations. Hinglish: SQL queries execute
+karne ke liye Spring ki class.
+
+Q4. What is DataSource? Answer: An object that provides database
+connections. Hinglish: Database connection provide karta hai.
+
+Q5. What is PreparedStatement? Answer: It executes parameterized SQL
+queries. Hinglish: Query mein ? placeholders ke through values set kar
+sakte hain. SQL injection ka risk kam hota hai.
+
+Q6. What is PreparedStatementCallback? Answer: A callback interface used
+to perform custom operations on a PreparedStatement. Hinglish:
+PreparedStatement par custom operation perform karta hai.
+
+Q7. What is RowMapper? Answer: It maps each row of a ResultSet into a
+Java object. Hinglish: Database row ko Java object mein convert karta
+hai.
+
+Q8. Difference between execute() and update()? Answer: execute() is for
+general SQL execution; update() is commonly used for INSERT, UPDATE and
+DELETE. Hinglish
