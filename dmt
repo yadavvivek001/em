@@ -1,0 +1,1177 @@
+PYTHON PROGRAMMING
+FULL PDF TEXT CONVERSION + SIMPLE VIVA QUESTIONS
+Source: PYTHON Programming.pdf (39 pages)
+Note: The original PDF text is reproduced page by page below. A few formulas and tables are embedded as images in the PDF and are transcribed under the relevant page headings. The original slide layout is simplified for a readable plain-text file.
+==============================================================================
+
+FULL PDF CONTENT
+
+============================== PAGE 01 OF 39 ==============================
+
+PYTHON Programming
+
+============================== PAGE 02 OF 39 ==============================
+
+Introduction to Python
+
+• Python is a widely used general-purpose, high level programming
+  language. It was initially designed by Guido van Rossum in 1991 and
+  developed by Python Software Foundation. It was mainly developed
+  for emphasis on code readability, and its syntax allows programmers
+  to express concepts in fewer lines of code.
+• Python is a programming language that lets you work quickly and
+  integrate systems more efficiently.
+• There are two major Python versions- Python 2 and Python 3.
+
+============================== PAGE 03 OF 39 ==============================
+
+Why to use Python
+
+1. Python is object-oriented
+Structure supports such concepts as polymorphism, operation overloading and multiple inheritance.
+2. Indentation
+Indentation is one of the greatest feature in python
+3. It’s free (open source)
+Downloading python and installing python is free and easy
+4. It’s Powerful
+• Dynamic typing
+• Built-in types and tools
+• Library utilities
+• Third party utilities (e.g. Numeric, NumPy, sciPy)
+• Automatic memory management
+5. It’s Portable
+• Python runs virtually every major platform used today
+• As long as you have a compatible python interpreter installed, python programs will run in exactly the same manner,
+irrespective of platform.
+
+============================== PAGE 04 OF 39 ==============================
+
+Why to use Python
+
+6. It’s easy to use and learn
+• No intermediate compile
+• Python Programs are compiled automatically to an intermediate form called byte code, which the interpreter then
+reads.
+• This gives python the development speed of an interpreter without the performance loss inherent in purely
+interpreted languages.
+• Structure and syntax are pretty intuitive and easy to grasp.
+7. Interpreted Language
+Python is processed at runtime by python Interpreter
+8. Interactive Programming Language
+Users can interact with the python interpreter directly for writing the programs
+9. Straight forward syntax
+The formation of python syntax is simple and straight forward which also makes it popular.
+
+============================== PAGE 05 OF 39 ==============================
+
+List:
+• It is a general purpose most widely used in data structures
+• List is a collection which is ordered and changeable and allows duplicate
+members. (Grow and shrink as needed, sequence type, sortable).
+• To use a list, you must declare it first. Do this using square brackets and
+separate values with commas.
+• We can construct / create list in many ways.
+
+list1=[1,2,3,'A','B',7,8,[10,11]]
+print(list1)
+
+============================== PAGE 06 OF 39 ==============================
+
+Function
+Function definition consists of following components:
+1. Keyword def indicates the start of function header.
+2. A function name to uniquely identify it. Function naming follows the same
+rules of writing identifiers in Python.
+3. Parameters (arguments) through which we pass values to a function. They
+are optional.
+4. A colon (:) to mark the end of function header.
+5. Optional documentation string (docstring) to describe what the function
+does.
+6. One or more valid python statements that make up the function body.
+Statements must have same indentation level (usually 4 spaces).
+7. An optional return statement to return a value from the function.
+
+============================== PAGE 07 OF 39 ==============================
+
+def add_numbers(x,y):
+  sum = x + y
+  return sum
+
+
+print("The sum is", add_numbers(5, 20))
+
+
+
+print("welcome")
+for x in range(3):
+  print("Good morning college",x)
+print("Good morning college")
+
+                                                            def add_sub(x,y):
+          def add(x,y):                   def add(x,y):
+                                                               c=x+y
+           c=x+y                              c=x+y
+                                                               d=x-y
+           print(c)                           return c
+                                                              return c,d
+          add(5,4)                        print(add(5,4))
+                                                            print(add_sub(10,5))
+
+============================== PAGE 08 OF 39 ==============================
+
+def calculete(a,b):
+    total=a+b                        def biggest(a,b):
+                                                                     def biggest(a,b,c):
+    diff=a-b                           if a>b :
+                                                                       if a>b :
+    prod=a*b                              return a
+                                                                          if a>c :
+    div=a/b                            else :
+                                                                             return a
+    mod=a%b                               return b
+                                                                          else :
+    return total,diff,prod,div,mod   a=int(input("Enter a value"))
+                                                                             return c
+a=int(input("Enter a value"))        b=int(input("Enter b value"))
+                                                                       else :
+b=int(input("Enter b value"))        #function call
+                                                                          if b>c :
+ #function call                      big= biggest(a,b)
+                                                                             return b
+s,d,p,q,m = calculete(a,b)           print("big number= ",big)
+                                                                          else :
+print("Sum= ",s)                                                             return c
+print("diff= ",d)                                                    a=int(input("Enter a value"))
+                                                                     b=int(input("Enter b value"))
+def result(a):                                                       c=int(input("Enter c value"))
+  if a>40:                                                           #function call
+     return "pass"                                                   big= biggest(a,b,c)
+  else:                                                              print("big number= ",big)
+     return "fail"
+a=int(input("Enter one subject
+marks"))
+print(result(a))
+
+============================== PAGE 09 OF 39 ==============================
+
+CONTROL FLOW, LOOPS
+  Statements:
+  In Python Iteration (Loops) statements are of three types:
+  1. While Loop
+  2. For Loop
+  3. Nested For Loops
+
+
+
+a=3                                 a=int(input('enter the number'))        a = int(input("Enter the number: "))
+                                    if a>5:                                 b = int(input("Enter the number: "))
+if a > 2:                                                                   c = int(input("Enter the number: "))
+                                       print("a is greater")
+  print(a, "is greater")            else:
+  print("done")                        print("a is smaller than the input   if a >= b and a >= c:
+                                    given")                                    print("a is greater")
+a = -1                                                                      elif b >= a and b >= c:
+if a < 0:                                                                      print("b is greater")
+  print(a, "a is smaller")                                                  else:
+                                                                               print("c is greater")
+  print("Finish")
+
+============================== PAGE 10 OF 39 ==============================
+
+i=1                          a=1                                          count = 0
+    while i < 10:                b=1                                          while (count < 9):
+                                 while a < 10:                                  print("The count is:", count)
+        print(i)                   print("Iteration", a)
+                                                                                count = count + 1
+        i=i+1                      a=a+1
+                                   b=b+1                                        print("Good bye!")
+                                   if b == 4:
+                                      break
+                                 print("While loop terminated")
+
+
+
+
+numbers = [1, 2, 4, 6, 11, 20]      #list of items                      for num in [11, 9, 88, 10, 90, 3, 19]:   for val in "string":
+seq=0                               list = ['M','R','C','E','T']          print(num)                               if val == "i":
+for val in numbers:                 i=1                                   if(num==88):                                continue
+  seq=val*val                       #Iterating over the list                 print("The number 88 is found")       print(val)
+  print(seq)                        for item in list:                        print("Terminating the loop")       print("The end")
+                                       print ('college ',i,' is ',item)      break
+                                       i = i+1
+
+============================== PAGE 11 OF 39 ==============================
+
+Dictionary
+#creating a dictionary
+college = {"ces":"block1","it":"block2","ece":"block3"}
+#Iterating over the dictionary to print keys
+print ('Keys are:')
+for keys in college:
+  print (keys)
+#Iterating over the dictionary to print values
+print ('Values are:')
+for blocks in college.values():
+  print(blocks)
+
+============================== PAGE 12 OF 39 ==============================
+
+for i in range(1,6):            def is_leap_year(year):
+  for j in range(0,i):            if year % 4 == 0:
+                                     if year % 100 == 0:
+      print(i, end=" ")
+                                        if year % 400 == 0:
+  print('')
+                                           return True # Divisible by 400, leap year
+                                        else:
+                                           return False # Divisible by 100 but not by 400, not a
+                                leap year
+                                     else:
+                                        return True # Divisible by 4 but not by 100, leap year
+  for i in range(1,6):            else:
+    for j in range(5,i-1,-1):        return False # Not divisible by 4, not a leap year
+        print(i, end=" ")
+    print('')                   # Main program
+                                year = int(input("Enter a year: "))
+
+                                if is_leap_year(year):
+                                    print(f"{year} is a leap year.")
+                                else:
+                                    print(f"{year} is not a leap year.")
+
+============================== PAGE 13 OF 39 ==============================
+
+Exception Handling                                n = int(input("Enter a number: "))
+try:
+   number = int(input("Enter a number: "))           print("Prime numbers less than", n, "are:")
+   print(number / 0)
+                                                     for num in range(2, n):
+except ZeroDivisionError:                              is_prime = True
+  print("Error: Division by zero is not allowed.")
+                                                       for i in range(2, int(num ** 0.5) + 1):
+except ValueError:                                       if num % i == 0:
+  print("Invalid input. Please enter a number.")             is_prime = False
+                                                             break
+
+                                                       if is_prime:
+                                                           print(num, end=" ")
+
+============================== PAGE 14 OF 39 ==============================
+
+NUMPY
+1.     NumPy shines when there are large quantities of “homogeneous”                        import numpy as np
+      (same-type) data to be processed on the CPU.
+2. As with built-in Python sequences, NumPy arrays are “0-indexed”: the first               a = np.array([1, 2, 3, 4, 5, 6])
+      element of the array is accessed using index 0, not 1.                                print(a[:3])
+3. print(a[:3])                                                                             print(a[3:])
+ This statement selects elements from the beginning of the array up to, but not
+ including, index 3.                                                                        a = np.array([[1, 2, 3, 4], [5, 6, 7, 8], [9,
+ - Starting index: 0 (default)                                                              10, 11, 12]])
+  - Ending index: 3 (excluded)                                                              a
+ 4. print(a[3:])
+ This statement selects elements starting from index 3 until the end of the array.
+ - Starting index: 3                                                                       data = np.array([1, 2, 3])
+  - Ending index: End of the array (default)                                               data[1]
+ 5. data[start:end]                                                                        data[0:2]
+ In data[-2:]:                                                                             data[1:]
+ - -2 means start from the second-last element.                                            data[-2:]
+ - : means continue until the end of the array.
+  - Since no ending index is specified, Python selects all remaining elements.
+ 6. The syntax for slicing is: data[start: stop] In data[0:2]: - 0 is the starting index
+ (included). - 2 is the stopping index (excluded).
+
+============================== PAGE 15 OF 39 ==============================
+
+NUMPY
+1.    The number of dimensions of an array is contained in the ndim attribute : a.ndim
+2.    The shape of an array is a tuple of non-negative integers that specify the number of elements
+      along each dimension: a.shape
+3.    The fixed, total number of elements in array is contained in the size attribute :a.size
+4. arr = np.array([2, 1, 5, 3, 7, 4, 6, 8])
+      np.sort(arr)
+ 5. a = np.array([1, 2, 3, 4])
+   b = np.array([5, 6, 7, 8])
+   np.concatenate((a, b))
+6. np.arange(4)
+7. Using arr.reshape() will return a reshaped array without changing the data. Just remember that
+      when you use the reshape method, the array you want to produce needs to have the same
+      number of elements as the original array.
+ a = np.arange(6)
+ print(a)
+ b = a.reshape(3, 2)
+ print(b)
+
+============================== PAGE 16 OF 39 ==============================
+
+NUMPY                            import numpy as np
+                                   data = np.array([10, 20, 30, 40, 50])
+import numpy as np                 print("Data:", data)
+                                   print("Mean:", np.mean(data))
+a = np.array([10, 20, 30])
+                                   print("Median:", np.median(data))
+b = np.array([2, 4, 5])            print("Standard Deviation:", np.std(data))
+
+print("Array a:", a)
+print("Array b:", b)
+                                    import numpy as np
+                                    data = np.random.rand(5)
+print("Addition:", a + b)           print(data)
+print("Subtraction:", a - b)
+print("Multiplication:", a * b)
+print("Division:", a / b)           import numpy as np
+print("Exponentiation:", a ** b)    a = np.array([1, 2, 3])
+                                    b = np.array([4, 5, 6])
+                                    result = np.concatenate((a, b))
+                                    print("Array a:", a)
+                                    print("Array b:", b)
+                                    print("Concatenated array:", result)
+
+============================== PAGE 17 OF 39 ==============================
+
+PANDA                                             import pandas as pd
+1.   It’s simple to read in a CSV that contains   # Read the CSV file
+     existing information. The best and           x = pd.read_csv( r'E:\New Folder\Data Mining-2026\LAb\Student
+     easiest way to do this is to use Pandas.     final\artist_listeners_plays.csv',
+                                                     header=0
+2.   pip install pandas                           ).values
+3.   A DataFrame is a two-dimensional
+     structure arranged in rows and columns.      # Display the data
+                                                  print(x)
+
+     import pandas as pd
+                                                           Students.csv
+     df = pd.read_csv("students.csv")                      Name,Roll_No,Marks
+                                                           Amit,101,85
+     print("CSV Data:")                                    Priya,102,72
+     print(df)                                             Rahul,103,91
+                                                           Sneha,104,68
+     print("\nColumn Names:")
+     print(df.columns.tolist())
+
+     print("\nNumber of Rows:", df.shape[0])
+     print("Number of Columns:", df.shape[1])
+
+============================== PAGE 18 OF 39 ==============================
+
+PANDA
+import pandas as pd                                      df['Marks']
+
+data = {                                                 Selects the Marks column from the DataFrame.
+  'Name': ['Amit', 'Priya', 'Rahul', 'Sneha', 'Riya'],
+  'Marks': [85, 35, 91, 28, 78]                          .apply()
+}
+                                                         Applies a function to every value in the Marks column,
+df = pd.DataFrame(data)                                  one value at a time.
+                                                         lambda x:
+df['Result'] = df['Marks'].apply(
+  lambda x: 'Pass' if x >= 40 else 'Fail'                Creates a small, anonymous function. Here, x represents
+)                                                        the marks of one student at a time.
+
+print(df)
+
+============================== PAGE 19 OF 39 ==============================
+
+Matplotlib                                                      import matplotlib.pyplot as plt
+
+                                                                     # Sample data
+1.   Python Programs for Data Visualization using Matplotlib         x = [1, 2, 3, 4, 5]
+2.   First, install Matplotlib if it is not already installed: pip   y = [10, 20, 15, 25, 30]
+     install matplotlib
+                                                                     # Draw line chart
+3.   plt.plot(x, y) draws a line chart using the given X and Y       plt.plot(x, y, marker='o')
+     values.
+4.   marker='o' displays circular markers at each data point.        # Add labels and title
+                                                                     plt.xlabel("X-axis")
+5.   plt.xlabel() assigns a label to the X-axis.                     plt.ylabel("Y-axis")
+6.   plt.ylabel() assigns a label to the Y-axis.                     plt.title("Simple Line Chart")
+7.   plt.title() adds a title to the chart.                          # Display the chart
+8.   plt.show() displays the chart.                                  plt.show()
+
+============================== PAGE 20 OF 39 ==============================
+
+Matplotlib                                      import matplotlib.pyplot as plt
+                                                 # Sample data
+1.   languages stores the programming language
+                                                 languages = ['Java', 'Python', 'PHP', 'JavaScript', 'C#', 'C++']
+     names.
+                                                 popularity = [22.2, 17.6, 8.8, 8, 7.7, 6.7]
+2.   popularity stores the corresponding
+     popularity values.                          # Draw bar chart
+
+3.   plt.bar() creates a vertical bar chart.
+                                                 plt.bar(languages, popularity)
+                                                 # Add labels and title
+4.   The height of each bar represents the
+     popularity of that language.                plt.xlabel("Programming Languages")
+
+5.   The X-axis shows programming languages,     plt.ylabel("Popularity (%)")
+     while the Y-axis shows popularity.          plt.title("Popularity of Programming Languages")
+                                                 # Display the chart
+                                                 plt.show()
+
+============================== PAGE 21 OF 39 ==============================
+
+Data Visualization
+                                                           import matplotlib.pyplot as plt
+ import matplotlib.pyplot as plt
+ sem = ['Sem I', 'Sem II', 'Sem III', 'Sem IV', 'Sem V']   fig, axs = plt.subplots(2, 2)
+ python_marks = [65, 70, 75, 80, 85]
+ java_marks = [60, 68, 72, 78, 82]
+                                                           axs[0, 0].plot([1, 2, 3, 4], [2, 4, 6, 8])
+                                                           axs[0, 0].set_title("Line Plot")
+ plt.plot(sem, python_marks, marker='o',
+ label='Python')
+                                                           axs[0, 1].bar(['A', 'B', 'C'], [4, 7, 5])
+ plt.plot(sem, java_marks, marker='s', label='Java')       axs[0, 1].set_title("Bar Chart")
+ plt.title("Subject Performance")
+                                                           axs[1, 0].scatter([1, 2, 3, 4], [8, 6, 4, 2])
+ plt.xlabel("Semester")
+                                                           axs[1, 0].set_title("Scatter Plot")
+ plt.ylabel("Average Marks")
+ plt.legend()                                              axs[1, 1].hist([2, 3, 3, 4, 5, 5, 6, 7, 8], bins=5)
+                                                           axs[1, 1].set_title("Histogram")
+import   matplotlib.pyplot as plt
+ plt.show()
+ marks = [35, 42, 48, 52, 55, 58, 60, 62,
+                                                           plt.tight_layout()
+      65, 68, 72, 75, 80, 85, 90]
+                                                           plt.show()
+ plt.hist(marks, bins=5, edgecolor='black')
+plt.title("Distribution of Python Marks")
+plt.xlabel("Marks")
+plt.ylabel("Frequency")
+plt.show()
+
+============================== PAGE 22 OF 39 ==============================
+
+Data Visualization                             import matplotlib.pyplot as plt
+import matplotlib.pyplot as plt
+                                                 python = [45, 50, 55, 60, 65, 70, 75, 80, 95]
+ branches = ['Mumbai', 'Pune', 'Nashik']
+                                                 java = [40, 45, 50, 55, 60, 65, 70, 75, 85]
+IT = [30, 25, 20]                                ds = [50, 55, 60, 65, 70, 75, 80, 85, 100]
+HR = [10, 15, 12]                                 data = [python, java, ds]
+ plt.bar(branches, IT, label='IT')                plt.boxplot(data, labels=['Python', 'Java', 'Data Science'])
+plt.bar(branches, HR, bottom=IT, label='HR')     plt.title("Subject-wise Marks Distribution")
+                                                 plt.ylabel("Marks")
+plt.title("Branch-wise Employee Distribution")   plt.show()
+plt.xlabel("Branches")
+                                                 1.   plt.boxplot() represents the distribution of numerical
+plt.ylabel("Number of Employees")                     data.
+plt.legend()                                     2.   The box shows the interquartile range (IQR).
+plt.show()                                       3.   The line inside the box represents the median.
+                                                 4.   Whiskers indicate the spread of the data, while possible
+                                                      outliers are shown separately.
+
+============================== PAGE 23 OF 39 ==============================
+
+Data Visualization
+import matplotlib.pyplot as plt
+                                                               import seaborn as sns
+import numpy as np
+                                                               import matplotlib.pyplot as plt
+
+data = np.array([                                              total_bill = [120, 150, 180, 200, 220, 250, 270,
+   [80, 70, 85, 90],                                                   300, 320, 350, 400, 450, 500, 550, 600]
+   [65, 75, 70, 80],
+   [90, 85, 95, 88],                                           sns.histplot(total_bill, kde=True)
+   [55, 60, 65, 70]
+])                                                             plt.title("Distribution of Customer Bills")
+ plt.imshow(data, cmap='hot', interpolation='nearest')         plt.xlabel("Total Bill Amount")
+plt.title("Student Marks Heatmap")                             plt.ylabel("Frequency")
+plt.xlabel("Subjects")                                         plt.show()
+plt.ylabel("Students")
+plt.colorbar()                                                 1.   sns.histplot() creates a histogram using Seaborn.
+plt.show()
+                                                               2.   kde=True adds a Kernel Density Estimation curve.
+                                                               3.   The histogram shows frequency, while the KDE
+                                                                    curve provides a smoothed representation of the
+• np.array() stores marks in a 2D matrix.
+                                                                    distribution.
+• plt.imshow() represents the matrix as a color-based image.
+• cmap='hot' uses a color gradient to represent values.
+• plt.colorbar() indicates the relationship between colors
+  and numerical values.
+
+============================== PAGE 24 OF 39 ==============================
+
+Data Visualization
+import seaborn as sns
+                                                   1.   pd.DataFrame() creates a structured dataset with Day and
+import matplotlib.pyplot as plt
+                                                        Total Bill columns.
+import pandas as pd                                2.   sns.boxplot() groups the bill values by day.
+ data = pd.DataFrame({                             3.   The plot helps compare median bills, variability, and
+   'Day': ['Mon', 'Mon', 'Mon', 'Mon',                  potential outliers across days.
+        'Tue', 'Tue', 'Tue', 'Tue',
+        'Wed', 'Wed', 'Wed', 'Wed',                       import pandas as pd
+        'Thu', 'Thu', 'Thu', 'Thu'],                      import matplotlib.pyplot as plt
+   'Total_Bill': [150, 220, 300, 350,
+             180, 250, 320, 400,                          data = pd.read_csv("charging_data.csv")
+             120, 200, 280, 360,
+                                                          print(data.head(10))
+             200, 270, 350, 450]
+})                                                        plt.scatter(data['kwhTotal'], data['dollars'])
+ sns.boxplot(x='Day', y='Total_Bill', data=data)
+                                                          plt.title("Electricity Consumption vs Charging Cost")
+plt.title("Day-wise Bill Distribution")                   plt.xlabel("Total Electricity (kWh)")
+plt.xlabel("Day")                                         plt.ylabel("Cost (Dollars)")
+plt.ylabel("Total Bill (₹)")                              plt.show()
+plt.show()
+
+============================== PAGE 25 OF 39 ==============================
+
+Data Frame                                            # 2c. Access rows where Age > 25
+                                                         print("2c. Access rows where Age > 25:")
+# Import required libraries                              print(df[df["Age"] > 25], "\n")
+import pandas as pd                                      # 3. DataFrame Information
+import numpy as np                                       # 3a. Display DataFrame information
+# Create sample data                                     print("3a. DataFrame Info:")
+data = {                                                 df.info()
+   "Name": ["Alice", "Bob", "Charlie", "David", None],   # 3b. Display shape of DataFrame
+   "Age": [24, 30, None, 22, 28],                        print("\n3b. Shape of DataFrame:", df.shape)
+   "City": ["New York", "London", "Paris", None,         # 3c. Display column names
+"Berlin"]                                                print("\n3c. Columns:", df.columns)
+}
+# Convert dictionary into DataFrame
+df = pd.DataFrame(data)
+# 2. Accessing DataFrame Elements
+# 2a. Access Name column
+print("2a. Access 'Name' column:")
+print(df["Name"], "\n")
+# 2b. Access first 3 rows
+print("2b. Access first 3 rows:")
+print(df.iloc[:3], "\n")
+
+============================== PAGE 26 OF 39 ==============================
+
+import pandas as pd
+import numpy as np
+print("4a. Fill missing values:")
+print(df.fillna({"Name": "Unknown", "Age":
+df["Age"].mean(), "City": "No City"}), "\n")
+print("4b. Drop rows with any missing values:")
+print(df.dropna(), "\n")
+print("4c. Replace missing values with zero:")
+print(df.replace(np.nan, 0), "\n“
+print("5. Sort by Age (ascending):\n",
+df.sort_values(by="Age"), "\n")
+print("6. Filter where City == 'London':\n", df[df["City"]
+== "London"], "\n")
+df["Age Next Year"] = df["Age"] + 1
+print("7. Added new column 'Age Next Year':\n", df,
+"\n")
+df_dropped = df.drop(columns=["City"])
+print("8. Dropped 'City' column:\n", df_dropped, "\n")
+df_renamed = df.rename(columns={"Name": "Full
+Name", "Age": "Current Age"}) print("9. Renamed
+Columns:\n", df_renamed)
+
+============================== PAGE 27 OF 39 ==============================
+
+Data wrangling using Pandas
+• Data Wrangling is the process of gathering, collecting, and transforming Raw data into
+  another format for better understanding, decision-making, accessing, and analysis in
+  less time. Data Wrangling is also known as Data Munging.
+• Data wrangling in Python deals with the below functionalities:
+• Data exploration: In this process, the data is studied, analyzed, and understood by
+  visualizing representations of data.
+• Dealing with missing values: Most of the datasets having a vast amount of data contain
+  missing values of NaN, they are needed to be taken care of by replacing them with
+  mean, mode, the most frequent value of the column, or simply by dropping the row
+  having a NaN value.
+• Reshaping data: In this process, data is manipulated according to the requirements,
+  where new data can be added or pre-existing data can be modified.
+• Filtering data: Some times datasets are comprised of unwanted rows or columns which
+  are required to be removed or filtered
+• Other: After dealing with the raw dataset with the above functionalities we get an
+  efficient dataset as per our requirements and then it can be used for a required purpose
+  like data analyzing
+
+============================== PAGE 28 OF 39 ==============================
+
+import pandas as pd
+                                                                df_filtered = df[df['Salary'] > 65000].copy()
+# Sample data                                                   # 4. Create a new column: Age Group
+data = {                                                        df_filtered['Age_Group'] = pd.cut(
+  'Name': ['Alice', 'Bob', 'Charlie', 'David', None],             df_filtered['Age'],
+  'Age': [25, 30, None, 22, 28],                                  bins=[20, 25, 30, 35],
+  'City': ['New York', 'Los Angeles', 'New York', None,           labels=['20-25', '26-30', '31-35'],
+'Chicago'],                                                       include_lowest=True
+  'Salary': [70000, 80000, 65000, 60000, None]                  )
+}                                                               print("\nCleaned and Filtered Data:")
+# Load data into DataFrame                                      print(df_filtered)
+df = pd.DataFrame(data)
+print("Original Data:")
+                                                        1.   fillna() – Replaces missing values with the specified
+print(df)
+# 1. Handling missing values
+                                                             value.
+# Fill missing Age with mean age                        2.   dropna(subset=...) – Removes rows where Name or
+df['Age'] = df['Age'].fillna(df['Age'].mean())               Salary is missing.
+# Fill missing City with 'Unknown'                      3.   astype(int) – Converts Salary from float to integer.
+df['City'] = df['City'].fillna('Unknown')               4.   .copy() – Creates an independent copy of filtered data
+# Drop rows where Name or Salary is missing                  and avoids SettingWithCopyWarning.
+df = df.dropna(subset=['Name', 'Salary'])               5.   pd.cut() – Divides Age into specified age groups.
+# 2. Convert Salary to integer                          6.   include_lowest=True – Ensures the lowest boundary
+df['Salary'] = df['Salary'].astype(int)
+                                                             (20) is included.
+# 3. Filter data: Salary greater than 65000
+
+============================== PAGE 29 OF 39 ==============================
+
+# Import pandas package                                             # Replace missing values with average
+import pandas as pd                                                 df['Marks'] = df['Marks'].fillna(avg)
+# Assign data                                                       print("\nData after replacing missing values:")
+data = {                                                            print(df)
+   'Name': ['Jai', 'Princi', 'Gaurav', 'Anuj', 'Ravi', 'Natasha',   # 2. Categorize Gender
+'Riya'],                                                            # M = 0 and F = 1
+   'Age': [17, 17, 18, 17, 18, 17, 17],                             df['Gender'] = df['Gender'].map({'M': 0, 'F': 1}).astype(float)
+   'Gender': ['M', 'F', 'M', 'M', 'M', 'F', 'F'],                   print("\nFinal Data after Gender Encoding:")
+   'Marks': [90, 76, 'NaN', 74, 65, 'NaN', 71]                      print(df)
+}
+# Convert data into DataFrame
+df = pd.DataFrame(data)
+print("Original Data:")
+print(df)
+# 1. Handling missing values
+# Convert 'NaN' string into actual missing values
+df['Marks'] = pd.to_numeric(df['Marks'], errors='coerce')
+# Calculate average marks (ignoring missing values)
+avg = df['Marks'].mean()
+print("\nAverage Marks:", avg)
+
+============================== PAGE 30 OF 39 ==============================
+
+import pandas as pd                                             import pandas as pd
+                                                                # Initializing student data
+# Creating first DataFrame: Student Details                     student_data = {
+details = pd.DataFrame({                                           'Name': ['Amit', 'Praveen', 'Jagroop', 'Rahul',
+   'ID': [101, 102, 103, 104, 105, 106, 107, 108, 109, 110],             'Vishal', 'Suraj', 'Rishab', 'Satyapal',
+   'NAME': ['Jagroop', 'Praveen', 'Harjot', 'Pooja', 'Rahul',            'Amit', 'Rahul', 'Praveen', 'Amit'],
+          'Nikita', 'Saurabh', 'Ayush', 'Dolly', 'Mohit'],         'Roll_no': [23, 54, 29, 36, 59, 38,
+   'BRANCH': ['CSE', 'CSE', 'CSE', 'CSE', 'CSE',                            12, 45, 34, 36, 54, 23],
+           'CSE', 'CSE', 'CSE', 'CSE', 'CSE']                      'Email': ['xxxx@gmail.com', 'xxxxxx@gmail.com',
+})                                                                        'xxxxxx@gmail.com', 'xx@gmail.com',
+# Creating second DataFrame: Fees Status                                  'xxxx@gmail.com', 'xxxxx@gmail.com',
+fees_status = pd.DataFrame({                                              'xxxxx@gmail.com', 'xxxxx@gmail.com',
+   'ID': [101, 102, 103, 104, 105, 106, 107, 108, 109, 110],              'xxxxx@gmail.com', 'xxxxxx@gmail.com',
+   'PENDING': ['5000', '250', 'NIL', '9000', '15000',                     'xxxxxxxxxx@gmail.com', 'xxxxxxxxxx@gmail.com']
+            'NIL', '4500', '1800', '250', 'NIL']                }
+})                                                              # Creating DataFrame
+# Merging two DataFrames using ID                               df3 = pd.DataFrame(student_data)
+merged_data = pd.merge(details, fees_status, on='ID')           # Removing duplicate records based on Roll_no
+                                                                non_duplicate = df3[~df3.duplicated('Roll_no')]
+# Display merged DataFrame                                      # Displaying non-duplicate records
+print("Merged Student Details and Fees Status:")                print("Student Records without Duplicate Roll Numbers:")
+print(merged_data)                                              print(non_duplicate)
+
+============================== PAGE 31 OF 39 ==============================
+
+import pandas as pd
+# Define first dictionary containing employee data
+data1 = {
+  'Name': ['Jai', 'Princi', 'Gaurav', 'Anuj'],
+  'Age': [27, 24, 22, 32],
+  'Address': ['Nagpur', 'Kanpur', 'Allahabad', 'Kannuaj'],
+  'Qualification': ['Msc', 'MA', 'MCA', 'Phd'],
+  'Mobile No': [97, 91, 58, 76]
+}
+# Define second dictionary containing employee data
+data2 = {
+  'Name': ['Gaurav', 'Anuj', 'Dhiraj', 'Hitesh'],
+  'Age': [22, 32, 12, 52],
+  'Address': ['Allahabad', 'Kannuaj', 'Allahabad', 'Kannuaj'],
+  'Qualification': ['MCA', 'Phd', 'Bcom', 'B.hons'],
+  'Salary': [1000, 2000, 3000, 4000]                             # Convert first dictionary into DataFrame
+}                                                                df = pd.DataFrame(data1, index=[0, 1, 2, 3])
+                                                                 # Convert second dictionary into DataFrame
+                                                                 df1 = pd.DataFrame(data2, index=[2, 3, 6, 7])
+                                                                 # Concatenate two DataFrames vertically
+                                                                 res = pd.concat([df, df1])
+                                                                 # Display concatenated DataFrame
+                                                                 print("Concatenated DataFrame:")
+                                                                 print(res)
+
+============================== PAGE 32 OF 39 ==============================
+
+SciPy ( Scientific Python)
+
+SciPy stands for Scientific Python. It is a Python library used for scientific computing,
+mathematical calculations, statistical analysis, optimization and scientific data processing.
+
+
+
+
+                                                             import numpy as np
+                                                             from scipy import stats
+   from scipy import constants                               data = np.array([1, 2, 3, 4, 5, 6, 7, 8, 9])
+   print("Pi:", constants.pi)                                # Calculate mean and standard deviation
+   print("Speed of Light:", constants.c)                     mean_val = np.mean(data)
+   print("Gravitational Constant:", constants.G)             std_dev = np.std(data)
+   print("Planck Constant:", constants.h)                    print(mean_val)
+   print("Avogadro Constant:", constants.Avogadro)           print(std_dev)
+
+============================== PAGE 33 OF 39 ==============================
+
+# Import required libraries                                 # Import the dataset
+import numpy as np                                          from sklearn.datasets import load_iris
+import matplotlib.pyplot as plt                             # Load the Iris dataset
+from sklearn.linear_model import LinearRegression
+                                                            iris = load_iris()
+# Example data (X: input feature, y: target)
+X = np.array([[1], [2], [3], [4], [5]])                     # Store the feature matrix (X) and response vector (y)
+y = np.array([1, 2, 3, 4, 5])                               X = iris.data
+# Create a linear regression model                          y = iris.target
+model = LinearRegression()                                  # Store feature names and target names
+# Train the model using the given data                      feature_names = iris.feature_names
+model.fit(X, y)                                             target_names = iris.target_names
+# Make predictions                                          # Print feature and target names
+y_pred = model.predict(X)
+                                                            print("Feature names:", feature_names)
+# Plot actual data points
+plt.scatter(X, y, color='blue', label='Actual Data')        print("Target names:", target_names)
+# Plot regression line                                      # Check the type of X
+plt.plot(X, y_pred, color='red', label='Regression Line')   print("\nType of X is:", type(X))
+# Add graph details
+plt.title("Simple Linear Regression")
+plt.xlabel("X")                                                     from sklearn.linear_model import LinearRegression
+plt.ylabel("y")                                                     import numpy as np
+plt.legend()                                                        X = np.array([[1], [2], [3], [4], [5]])
+# Display graph                                                     y = np.array([10, 20, 30, 40, 50])
+plt.show()                                                          model = LinearRegression()
+# Display model coefficients                                        model.fit(X, y)
+print("Coefficients:", model.coef_)                                 prediction = model.predict([[6]])
+print("Intercept:", model.intercept_)                               print("Predicted Marks:", prediction)
+
+============================== PAGE 34 OF 39 ==============================
+
+# Import required libraries
+from sklearn.datasets import load_iris
+from sklearn.model_selection import train_test_split
+from sklearn.neighbors import KNeighborsClassifier
+from sklearn.metrics import accuracy_score
+# Load the Iris dataset
+iris = load_iris()
+# Store input features and target labels
+X = iris.data
+y = iris.target
+# Split dataset into training and testing sets
+X_train, X_test, y_train, y_test = train_test_split(
+   X, y, test_size=0.3, random_state=42
+)
+# Create KNN classifier with 3 neighbors
+knn = KNeighborsClassifier(n_neighbors=3)
+# Train the model
+knn.fit(X_train, y_train)
+# Predict the test data
+y_pred = knn.predict(X_test)
+# Calculate accuracy
+print("Accuracy:", accuracy_score(y_test, y_pred))
+
+============================== PAGE 35 OF 39 ==============================
+
+Elbow Method for Optimal K (K-Means Clustering)
+The Elbow Method is a technique used in the K-Means Clustering algorithm to determine the optimal number of clusters
+(K) for a given dataset.
+
+ What is WCSS?
+1. WCSS measures how closely data points are grouped around their cluster centroids.
+2. Lower WCSS indicates that data points are closer to their respective centroids.
+3. As the number of clusters increases, WCSS generally decreases.
+
+ How to Identify the Elbow Point?
+ The elbow point is the location where the graph changes from a steep downward curve to a relatively flat curve.
+ In the given graph:
+1. Initially, WCSS decreases rapidly.
+2. After K = 3, the decrease becomes gradual.
+3. Therefore, the elbow point is approximately K = 3.
+
+
+[ADDITIONAL CONTENT READ FROM THE PAGE IMAGE]
+WCSS means Within-Cluster Sum of Squares. It measures the sum of squared distances between data points and their respective cluster centroids.
+Formula (plain-text form): WCSS = sum over clusters j=1..K of sum over points i=1..n_j of (x_ij - mu_j)^2.
+Where: K = number of clusters; x_ij = a data point in cluster j; mu_j = centroid of cluster j; n_j = number of data points in cluster j.
+
+============================== PAGE 36 OF 39 ==============================
+
+Mean Absolute Error (MAE)
+
+Mean Absolute Error measures the average difference between the actual values and the predicted values.
+It tells us how far the model's predictions are from the actual values.
+Formula:
+
+
+ Where:
+ Actual = Original value
+ Predicted = Value predicted by the model
+ n = Total number of predictions
+ Interpretation:
+ MAE = 0.8533 means that, on average, the model's predictions differ from the actual values by approximately 0.8533 units.
+ MAE = 0 means perfect prediction.
+1. Lower MAE indicates better prediction.
+2. Higher MAE indicates larger prediction errors
+
+
+[ADDITIONAL CONTENT READ FROM THE PAGE IMAGE]
+MAE formula: MAE = sum of |Actual - Predicted| / n.
+Actual = original value; Predicted = value predicted by the model; n = total number of predictions.
+
+============================== PAGE 37 OF 39 ==============================
+
+R-Squared Score (R²)
+
+R-Squared measures how well a regression model explains the variation in the actual data.
+Interpretation:
+R² = 1: Perfect prediction.
+R² = 0: Model performs like simply predicting the mean of actual values.
+R² less than 0: Model performs worse than predicting the mean.
+In this example:
+R² = -0.56 indicates that the model is performing poorly. Its predictions are worse than simply predicting the average
+actual value.
+
+Confusion Matrix
+A Confusion Matrix is used to evaluate the performance of a classification model.
+Given matrix:
+
+
+[ADDITIONAL CONTENT READ FROM THE PAGE IMAGE]
+Accuracy formula shown: Accuracy = (Correct Predictions / Total Predictions) x 100.
+The example calculates (0 + 0 + 36) / 150 x 100 = 24%.
+Confusion matrix (rows are actual classes; columns are predicted classes):
+                 Predicted 0   Predicted 1   Predicted 2
+Actual 0               0             50             0
+Actual 1              48              0             2
+Actual 2              14              0            36
+Diagonal values represent correct predictions. Other values represent incorrect predictions.
+
+============================== PAGE 38 OF 39 ==============================
+
+APRIORI ALGORITHM
+
+pip install pandas mlxtend matplotlib
+
+Two important parameters:
+- metric="confidence": Uses confidence to evaluate the rules.
+- min_threshold=0.7: Keeps rules having at least 70% confidence.
+
+
+[ADDITIONAL CONTENT READ FROM THE PAGE IMAGE]
+Lift measures the strength of the relationship between two items compared with their independent occurrence.
+Formula: Lift(X -> Y) = Confidence(X -> Y) / Support(Y).
+Interpretation: Lift greater than 1 = positive association; lift equal to 1 = no association; lift less than 1 = negative association.
+
+
+============================== PAGE 39 OF 39 ==============================
+
+Gini Index (Gini Impurity) in Decision Tree
+The Gini index is a measure used in a decision-tree classification algorithm to determine how impure or mixed the data is at a particular node. It helps the algorithm select the best feature and splitting point to divide the dataset into different classes.
+Formula: Gini = 1 - sum from i=1 to n of (P_i)^2.
+Where: P_i = probability of a record belonging to class i; n = total number of classes.
+Interpretation:
+- Gini value 0: Pure node; all records belong to one class.
+- Gini value near 0: Less impurity.
+- Higher Gini value: More impurity or mixed classes.
+
+
+==============================================================================
+SIMPLE VIVA QUESTIONS WITH ANSWERS
+Questions are kept short and answers are written in easy language. They follow the topics and examples in the PDF.
+
+Q1. What is Python?
+A1. Python is a general-purpose, high-level programming language.
+
+Q2. Who designed Python and when?
+A2. Guido van Rossum initially designed Python in 1991.
+
+Q3. What was an important design goal of Python?
+A3. Code readability and writing concepts in fewer lines of code.
+
+Q4. What are the two major Python versions mentioned in the notes?
+A4. Python 2 and Python 3.
+
+Q5. Why is Python called open source?
+A5. It is free to download and install.
+
+Q6. What is indentation in Python?
+A6. Indentation is the spacing at the beginning of a line used to show a code block.
+
+Q7. Why is Python portable?
+A7. It runs on major platforms when a compatible Python interpreter is installed.
+
+Q8. What is an interpreted language?
+A8. It is processed at runtime by an interpreter.
+
+Q9. What is interactive programming?
+A9. A user can interact directly with the Python interpreter to write programs.
+
+Q10. What is a list?
+A10. A list is an ordered, changeable collection that allows duplicate members.
+
+Q11. Which brackets are used to create a list?
+A11. Square brackets [ ].
+
+Q12. Can a Python list contain different types of values?
+A12. Yes. The PDF example contains numbers, strings, and a nested list.
+
+Q13. What is a function?
+A13. A function is a named block of Python statements that performs a task.
+
+Q14. Which keyword starts a function definition?
+A14. The def keyword.
+
+Q15. What are parameters in a function?
+A15. They are optional inputs through which values are passed to a function.
+
+Q16. What does return do?
+A16. It returns a value from a function.
+
+Q17. What is a docstring?
+A17. It is an optional documentation string that describes what a function does.
+
+Q18. How many spaces are usually used for function-body indentation in the notes?
+A18. Usually four spaces.
+
+Q19. What are the three loop types listed in the PDF?
+A19. While loop, for loop, and nested for loops.
+
+Q20. What is a while loop?
+A20. It repeats statements while its condition is true.
+
+Q21. What is a for loop used for in the examples?
+A21. It is used to iterate over items in a list or characters in a string.
+
+Q22. What is a nested loop?
+A22. A loop written inside another loop.
+
+Q23. What does break do?
+A23. It terminates the loop.
+
+Q24. What does continue do?
+A24. It skips the current iteration and continues with the next iteration.
+
+Q25. What is a dictionary?
+A25. A collection that stores data as key-value pairs.
+
+Q26. How can dictionary keys be printed?
+A26. By iterating over the dictionary, as shown in the PDF example.
+
+Q27. How can dictionary values be printed?
+A27. By using the values() method.
+
+Q28. What is exception handling?
+A28. It is a way to handle errors that occur while a program runs.
+
+Q29. Which blocks are used in the PDF's exception-handling example?
+A29. try and except.
+
+Q30. What does ZeroDivisionError mean?
+A30. It is an error raised when a number is divided by zero.
+
+Q31. What does ValueError mean in the example?
+A31. It occurs when the input cannot be converted to the required number type.
+
+Q32. What is NumPy used for in the notes?
+A32. It is used to process large quantities of homogeneous, same-type data.
+
+Q33. What is the first index of a NumPy array?
+A33. Index 0; NumPy arrays are zero-indexed.
+
+Q34. What is array slicing?
+A34. It selects part of an array using start and stop positions.
+
+Q35. What does a.ndim return?
+A35. The number of dimensions of an array.
+
+Q36. What does a.shape return?
+A36. A tuple showing the number of elements along each dimension.
+
+Q37. What does a.size return?
+A37. The total number of elements in the array.
+
+Q38. What does np.sort() do?
+A38. It sorts the elements of an array.
+
+Q39. What does np.concatenate() do?
+A39. It joins arrays together.
+
+Q40. What does np.arange(4) create?
+A40. An array of values starting at 0 and ending before 4.
+
+Q41. What does reshape() do?
+A41. It returns an array with a new shape without changing the data; the total element count must stay the same.
+
+Q42. Name three NumPy statistical functions shown in the PDF.
+A42. np.mean(), np.median(), and np.std().
+
+Q43. What is Pandas?
+A43. Pandas is a Python library used to work with data, including reading CSV files.
+
+Q44. What is a DataFrame?
+A44. A two-dimensional data structure arranged in rows and columns.
+
+Q45. Which Pandas function reads a CSV file?
+A45. pd.read_csv().
+
+Q46. What does df.columns show?
+A46. The column names of a DataFrame.
+
+Q47. What does df.shape show?
+A47. The number of rows and columns.
+
+Q48. What does apply() do in the example?
+A48. It applies a function to each value in a column.
+
+Q49. What is a lambda function?
+A49. A small anonymous function; the PDF uses one to assign Pass or Fail.
+
+Q50. What is data wrangling?
+A50. Gathering, collecting, and transforming raw data into a useful format; it is also called data munging.
+
+Q51. What is a missing value commonly represented as in Pandas?
+A51. NaN.
+
+Q52. What does fillna() do?
+A52. It replaces missing values with a specified value.
+
+Q53. What does dropna() do?
+A53. It removes rows with missing values, according to the selected options.
+
+Q54. What does astype(int) do?
+A54. It converts a column to integer type.
+
+Q55. What does pd.cut() do in the example?
+A55. It divides numeric age values into specified groups or bins.
+
+Q56. What does pd.merge() do in the PDF example?
+A56. It combines two DataFrames using a common ID column.
+
+Q57. What does pd.concat() do?
+A57. It combines DataFrames; the shown example concatenates them vertically.
+
+Q58. What is Matplotlib used for?
+A58. It is used for data visualization and drawing charts.
+
+Q59. What does plt.plot(x, y) create?
+A59. A line chart.
+
+Q60. What does marker='o' show?
+A60. Circular markers at data points.
+
+Q61. What does plt.bar() create?
+A61. A vertical bar chart.
+
+Q62. What does plt.hist() create?
+A62. A histogram showing the frequency distribution of values.
+
+Q63. What does plt.scatter() create?
+A63. A scatter plot showing pairs of values as points.
+
+Q64. What does plt.boxplot() show?
+A64. The distribution of numerical data, including the median, spread, and possible outliers.
+
+Q65. What does plt.imshow() do in the heatmap example?
+A65. It displays a matrix as a color-based image.
+
+Q66. What does Seaborn's sns.histplot() create?
+A66. A histogram; kde=True adds a smoothed density curve.
+
+Q67. What does SciPy stand for?
+A67. Scientific Python.
+
+Q68. What is SciPy used for according to the PDF?
+A68. Scientific computing, mathematical calculations, statistical analysis, optimization, and scientific data processing.
+
+Q69. Which library is used for the machine-learning examples?
+A69. Scikit-learn (sklearn).
+
+Q70. What is Linear Regression used for in the example?
+A70. It trains a model on input and target values and predicts numeric values.
+
+Q71. What does model.fit() do?
+A71. It trains the model using the supplied data.
+
+Q72. What does model.predict() do?
+A72. It produces predictions from the trained model.
+
+Q73. What is the Iris dataset used for in the notes?
+A73. It is used in the scikit-learn classification examples.
+
+Q74. What does train_test_split() do?
+A74. It splits data into training and testing sets.
+
+Q75. What is KNN?
+A75. K-Nearest Neighbors, a classification method used in the PDF example.
+
+Q76. What is K-Means clustering?
+A76. A clustering algorithm that groups data into K clusters.
+
+Q77. What is WCSS?
+A77. Within-Cluster Sum of Squares; it measures how close points are to their cluster centroids.
+
+Q78. What is the Elbow Method used for?
+A78. It helps choose the optimal number of clusters K in K-Means.
+
+Q79. What elbow point is identified in the PDF example?
+A79. Approximately K = 3.
+
+Q80. What is MAE?
+A80. Mean Absolute Error; it measures the average absolute difference between actual and predicted values.
+
+Q81. What does MAE = 0 mean?
+A81. A perfect prediction.
+
+Q82. What does a lower MAE indicate?
+A82. Better prediction.
+
+Q83. What does R-squared measure?
+A83. How well a regression model explains the variation in actual data.
+
+Q84. What does R-squared equal to 1 mean?
+A84. Perfect prediction.
+
+Q85. What does R-squared equal to 0 mean?
+A85. The model performs like predicting the mean of the actual values.
+
+Q86. What does a negative R-squared mean in the PDF explanation?
+A86. The model performs worse than simply predicting the mean.
+
+Q87. What is a confusion matrix?
+A87. A table used to evaluate a classification model by comparing actual and predicted classes.
+
+Q88. What do diagonal values in a confusion matrix represent?
+A88. Correct predictions.
+
+Q89. How is accuracy calculated in the PDF example?
+A89. Correct predictions divided by total predictions, multiplied by 100.
+
+Q90. What is the Apriori Algorithm topic about in the PDF?
+A90. Association rules between items, evaluated using parameters such as confidence and lift.
+
+Q91. What does metric='confidence' mean in the Apriori example?
+A91. Confidence is used to evaluate the rules.
+
+Q92. What does min_threshold=0.7 mean?
+A92. Only rules with at least 70% confidence are kept.
+
+Q93. What is lift?
+A93. It measures the strength of the relationship between two items compared with their independent occurrence.
+
+Q94. What does lift greater than 1 indicate?
+A94. A positive association.
+
+Q95. What does lift equal to 1 indicate?
+A95. No association.
+
+Q96. What does lift less than 1 indicate?
+A96. A negative association.
+
+Q97. What is the Gini Index?
+A97. A measure of impurity or mixed classes at a node in a decision tree.
+
+Q98. What does a Gini value of 0 mean?
+A98. A pure node where all records belong to one class.
+
+Q99. What does a higher Gini value indicate?
+A99. More impurity or more mixed classes.
+
